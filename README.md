@@ -120,12 +120,12 @@ A personal portfolio built with a modern React-based stack.
 <!-- AUTO-PROJECTS:START -->
 | Project | Description | Language | Last Updated |
 |---|---|---|---|
+| [nuvora](https://github.com/BuddhiDihansa/nuvora) | A secure cloud-native file storage platform built with Next.js, FastAPI, and Oracle Cloud Infrast... | TypeScript | 2026-11-15 |
 | [Defectra](https://github.com/BuddhiDihansa/Defectra) | Project details coming soon. | Python | 2026-11-09 |
 | [EVISION-360](https://github.com/BuddhiDihansa/EVISION-360) | Project details coming soon. | Jupyter Notebook | 2026-11-09 |
 | [dihansawork](https://github.com/BuddhiDihansa/dihansawork) | Project details coming soon. | TypeScript | 2026-10-05 |
 | [Lanka-Explores](https://github.com/BuddhiDihansa/Lanka-Explores) | Project details coming soon. | TypeScript | 2026-09-25 |
 | [DS-2Y-R-Project-Group-D](https://github.com/BuddhiDihansa/DS-2Y-R-Project-Group-D) | This repository contains our R programming project for the DS202.3 module. It includes data clean... | HTML | 2026-02-14 |
-| [DS201.3-Data-Science-Coursework](https://github.com/BuddhiDihansa/DS201.3-Data-Science-Coursework) | This repository contains our R programming project for the DS202.3 module. It includes data clean... | Jupyter Notebook | 2026-02-03 |
 <!-- AUTO-PROJECTS:END -->
 
 <sub>This section is automatically refreshed from my public GitHub repositories.</sub>
